@@ -1,3 +1,8 @@
-Welcome to the float_valve wiki!
+Welcome to the High Flow Float Valve wiki!
 
-Link to symposium 1 - https://docs.google.com/presentation/d/1xGa1CXxMCIX7vzBLoL-IFLly7ZNmdRvuQK61N6Hsro0/edit?usp=sharing
+High Flow Float Valve is a fabrication team that will fabricate a float valve to alleviate distribution tank overflow during off-peak hours.
+
+## Previous Members 
+* Felix Yang - fyy2 
+* Julia Timko - jt663 
+* Alycia Storch - ats228
